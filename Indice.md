@@ -4,7 +4,7 @@ El sistema de gestión "Candidato en Línea" es una plataforma desarrollada por 
 Indice
 1. Documentos de Gestión  
    1.1 [Plan de proyecto](https://github.com/elnw/CandidatoEnLinea/wiki/Plan-de-proyecto)  
-   1.2 Cronograma  
+   1.2 [Cronograma](https://github.com/elnw/CandidatoEnLinea/wiki/Cronograma-del-proyecto)  
    1.3 Plan de gestión de riesgos  
 2. Documentos de Análisis  
    2.1 Historias de Usuario  

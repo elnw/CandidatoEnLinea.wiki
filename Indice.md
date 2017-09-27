@@ -7,7 +7,7 @@ Indice
    1.2 [Cronograma](https://github.com/elnw/CandidatoEnLinea/wiki/Cronograma-del-proyecto)  
    1.3 [Plan de gestión de riesgos](https://github.com/elnw/CandidatoEnLinea/wiki/Plan-de-gesti%C3%B3n-de-riesgos)  
 2. Documentos de Análisis  
-   2.1 Historias de Usuario  
+   2.1 [Historias de Usuario] (https://github.com/elnw/CandidatoEnLinea/wiki/Historias-de-Usuarios)  
 3. Diseño  
    3.1 Arquitectura del sistema  
    3.2 Modelo E/R de la base de datos  

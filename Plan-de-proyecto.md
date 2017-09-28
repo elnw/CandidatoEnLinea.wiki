@@ -2,13 +2,15 @@ Gestor de proyectos: Giancarlo León
   
 **Roles del proyecto: **  
 
-**Analista de desarrollo Full Stack  **
+**Analista de desarrollo Full Stack**
+Rodrigo Uribe
 
 **Desarrollador QA **   
 Armando Casas
 
 
-**Desarrollador SQA  **
+**Desarrollador SQA**
+Zoila Baca
  
 Para la entrega de este proyecto se ha contemplado 3 entregas.   
 

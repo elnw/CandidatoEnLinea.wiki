@@ -9,7 +9,7 @@ Indice
 2. Documentos de Análisis  
    2.1 [Historias de Usuario](https://github.com/elnw/CandidatoEnLinea/wiki/Historias-de-Usuarios)  
 3. Diseño  
-   3.1 Arquitectura del sistema  
+   3.1 [Arquitectura del sistema](https://github.com/elnw/CandidatoEnLinea/wiki/Arquitectura-del-sistema)  
    3.2 [Modelo E/R de la base de datos](https://github.com/elnw/CandidatoEnLinea/wiki/Modelo-E-R-de-la-Base-de-Datos)  
 
 4. Documentos de Pruebas  

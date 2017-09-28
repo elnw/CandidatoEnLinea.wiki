@@ -22,6 +22,8 @@ Indice
 
 6. Puesta en producción  
    6.1 Implementación de pruebas  
+   6.2 Diagrama de Despliegue
+
 
 
 

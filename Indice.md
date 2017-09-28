@@ -1,6 +1,3 @@
-La presente wiki contiene la documentación del proyecto "Candidato en linea"
-El sistema de gestión "Candidato en Línea" es una plataforma desarrollada por dos alumnos de la UPC para facilitar la gestión de información sobre los diferentes candidatos políticos registrados en la institución, los cuales están almacenados en una base de datos. 
-
 Indice
 1. Documentos de Gestión  
    1.1 [Plan de proyecto](https://github.com/elnw/CandidatoEnLinea/wiki/Plan-de-proyecto)  

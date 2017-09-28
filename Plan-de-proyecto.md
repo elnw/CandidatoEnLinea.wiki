@@ -16,3 +16,6 @@ En la primera entrega se presentara una demo que contendrá las funciones mas b�
 En la segunda entrega se mostrará el producto completamente funcional , el cual sera revisado para pulir funcionalidades y conversar acerca de aspectos graficos menores. 
 Finalmente, en la tercera entrega se presentará el trabajo terminado junto con data real cargada para ponerlo en producción.
 
+Work Breakdown Structure
+![](https://s26.postimg.org/xo5i1dshl/wbs.png)
+

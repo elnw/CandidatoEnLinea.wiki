@@ -23,7 +23,7 @@ Indice
 6. Puesta en producción  
    6.1 [Implementación de pruebas](https://github.com/elnw/CandidatoEnLinea/wiki/Implementaci%C3%B3n-de-pruebas)  
    6.2 [Diagrama de Despliegue](https://github.com/elnw/CandidatoEnLinea/wiki/Diagrama-de-despliegue)  
-   6.3 Requerimientos no funcionales
+   6.3 [Requerimientos no funcionales](https://github.com/elnw/CandidatoEnLinea/wiki/Requerimientos-no-funcionales)
 
 
 

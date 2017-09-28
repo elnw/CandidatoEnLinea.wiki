@@ -13,7 +13,7 @@ Indice
    3.2 [Modelo E/R de la base de datos](https://github.com/elnw/CandidatoEnLinea/wiki/Modelo-E-R-de-la-Base-de-Datos)  
 
 4. Documentos de Pruebas  
-   4.1 Plan de pruebas  
+   4.1 [Plan de pruebas](https://github.com/elnw/CandidatoEnLinea/wiki/Plan-de-pruebas)  
    4.2 Casos de pruebas  
    4.3 Informe de resultados de pruebas  
 

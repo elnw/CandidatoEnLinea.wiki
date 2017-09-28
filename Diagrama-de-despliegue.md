@@ -1,0 +1,1 @@
+![](https://s26.postimg.org/tr9smfdyx/daigrama.png)

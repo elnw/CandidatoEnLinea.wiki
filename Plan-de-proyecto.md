@@ -1,13 +1,11 @@
-Gestor de proyectos: Giancarlo León  
+#Roles del proyecto:
+**Gestor de proyectos:** Giancarlo León  
   
-**Roles del proyecto: **  
-
 **Analista de desarrollo Full Stack**
 Rodrigo Uribe
 
-**Desarrollador QA **   
+**Desarrollador QA**   
 Armando Casas
-
 
 **Desarrollador SQA**
 Zoila Baca

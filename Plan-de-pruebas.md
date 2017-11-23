@@ -23,6 +23,18 @@ Descripción de las pruebas unitarias:
 >Validar que al gestionar el listado Candidatos se muestre el histórico de todos los Candidatos creados  
 >Resultado esperado: 2 Candidatos listados  
 
+Descripción de la prueba de perfomance web:
+>Parámetros:  
+Carga por pasos   
+Usuarios iniciales: 10  
+Duracion del paso: 10 segundos   
+Usuarios por paso: 20  
+Usuarios totales: 1000  
+
+
+
+
+
 
 
 

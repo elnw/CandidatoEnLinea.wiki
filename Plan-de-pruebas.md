@@ -13,15 +13,15 @@ Descripción de las pruebas unitarias:
 >Validar que las estadísticas mostradas no tengan valores negativos 
 >Resultado esperado: Cualquiera mayor o igual a 0  
  2. BKLGI005: 
-      * CP_BKLGI003_01:
->Validar que al gestionar el listado Distritos se muestre el histórico de todos los distritos creados
->Resultado esperado: 4 Distritos listados
-      * CP_BKLGI003_02:
->Validar que al gestionar el listado Partidos Politicos se muestre el histórico de todos los Partidos Politicos creados
->Resultado esperado: 2 Partidos Politicos listados
-      * CP_BKLGI003_03:
->Validar que al gestionar el listado Candidatos se muestre el histórico de todos los Candidatos creados
->Resultado esperado: 2 Candidatos listados
+      * CP_BKLGI003_01:  
+>Validar que al gestionar el listado Distritos se muestre el histórico de todos los distritos creados  
+>Resultado esperado: 4 Distritos listados  
+      * CP_BKLGI003_02:  
+>Validar que al gestionar el listado Partidos Politicos se muestre el histórico de todos los Partidos Politicos creados  
+>Resultado esperado: 2 Partidos Politicos listados  
+      * CP_BKLGI003_03:  
+>Validar que al gestionar el listado Candidatos se muestre el histórico de todos los Candidatos creados  
+>Resultado esperado: 2 Candidatos listados  
 
 
 

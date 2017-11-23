@@ -25,6 +25,9 @@ Descripción de las pruebas unitarias:
 
 Descripción de la prueba de perfomance web:
 >Parámetros:  
+Warm-up: 5 segundos  
+Duracion del test: 10 minutos
+Escenario: DiaElecciones
 Carga por pasos   
 Usuarios iniciales: 10  
 Duracion del paso: 10 segundos   
